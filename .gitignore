@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+historico_resultados.csv
+replay_golo_*.txt
+!replay_golo_jv_3_ja_0.txt
