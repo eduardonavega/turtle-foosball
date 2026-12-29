@@ -2,6 +2,8 @@
 
 A two-player, top-down football game played with discs, written in Python with the standard `turtle` module. First-year project for the Introduction to Programming course at the University of Coimbra (2023/2024), based on the course's starter code, by **Eduardo Navega**.
 
+![Replay of a goal in VAR mode](docs/replay.png)
+
 ## Features
 
 - Two players on the same keyboard
